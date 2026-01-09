@@ -1,0 +1,134 @@
+/* ===== Общие стили ===== */
+body {
+    text-align: center;
+}
+
+.page-wrapper {
+    display: inline-block;
+    padding: 10px;
+    text-align: left;
+}
+
+.pages-separator {
+    border-top: 1px solid black;
+    margin: 10px 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+    color: #000;
+}
+
+h1 {
+    margin-bottom: 10px;
+}
+
+h2 {
+    margin-top: 25px;
+}
+
+/* ===== Select / input ===== */
+select, input[type="text"], input[type="number"], input[type="date"] {
+    padding: 3px;
+    margin: 3px 0;
+}
+
+/* ===== Таблица ===== */
+table {
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 5px 8px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    font-weight: bold;
+}
+
+/* выравнивание текста в нужных колонках */
+td:nth-child(2),
+td:nth-child(3) {
+    text-align: left;
+}
+
+/* ===== Кнопки Edit / Delete ===== */
+table button {
+    border: 1px solid black;
+    background: white;
+    cursor: pointer;
+    padding: 3px 5px;
+}
+
+table button img {
+    width: 24px;
+    height: 24px;
+}
+
+/* ===== Пагинация ===== */
+#pagesButtons {
+    margin-top: 10px;
+}
+
+#pagesButtons button {
+    border: 1px solid black;
+    background: white;
+    margin-right: 4px;
+    padding: 2px 6px;
+    cursor: pointer;
+}
+
+#pagesButtons button:hover {
+    background: #eee;
+}
+
+#pagesButtons button[style*="red"] {
+    font-weight: bold;
+}
+
+/* ===== Create new account ===== */
+label {
+    display: inline-block;
+    width: 80px;
+}
+
+button[type="submit"] {
+    border: 1px solid black;
+    background: white;
+    cursor: pointer;
+    padding: 24px 6px;
+}
+
+button[type="submit"] img {
+    width: 28px;
+    height: 28px;
+}
+
+button:hover {
+    background: #eee;
+}
+
+.create-actions {
+    margin-top: 10px;
+    margin-left: 90px; /* ← подбираем под ширину label */
+}
+
+table button,
+button[type="submit"] {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    line-height: 0;
+}
+
+table button img,
+button[type="submit"] img {
+    width: 24px;
+    height: 24px;
+}
